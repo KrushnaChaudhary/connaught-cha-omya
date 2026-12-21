@@ -3,9 +3,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#18161a"><title>Connaught Cha Omya • कॅनॉटचा ओम्या</title>
 <link rel="manifest" href="./game.webmanifest"><link rel="apple-touch-icon" href="./csn-192.png"><link rel="icon" href="./logo.svg">
-  <script type="module" crossorigin src="./assets/index-Ba2glAN-.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/shop-names-_VTL3nyA.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-_c0kz6N0.css">
+  <script type="module" crossorigin src="./assets/index-DF_AtVEu.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shop-names-DYfXtGSx.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BuJCUkal.css">
 </head><body>
 <canvas id="scene" aria-label="Connaught Place 3D street"></canvas>
 <img id="arrival" alt="" fetchpriority="high" src="./omya-dusk.webp?v=chai">
@@ -19,11 +19,11 @@
 <h2 lang="mr">कॅनॉटचा ओम्या</h2>
 <div class="ctas"><button class="play" id="start" disabled><span id="startlabel" role="status" aria-live="polite">Loading street</span><span data-icon="arrow"></span></button><button id="prefs" class="settings"><span data-icon="gear"></span> Settings</button></div>
 </section>
-<footer><span id="save-note">Autosave on</span></footer>
+<footer><span id="save-note">Autosave on</span><button type="button" id="district-mode">Explore expanded district</button></footer>
 </main>
 <button id="restore-audio" hidden>Enable sound</button>
 <div id="hud" hidden>
- <div class="status"><div id="cash"></div><div id="heat"></div><div id="location"></div></div>
+ <div class="status"><div id="cash"></div><div id="heat"></div><div id="location"></div><div id="hud-time" hidden></div></div>
  <div class="radar"><canvas id="radar" width="348" height="348"></canvas><div><span id="hp"><i id="ghost"></i><i id="health"></i></span><i id="stamina"></i></div></div><div id="hurt" aria-hidden="true"></div>
  <section id="dispatch" hidden>
   <header><b id="policeTitle"></b><span id="policeTime"></span></header>
@@ -36,6 +36,9 @@
  <div id="beat" role="status" hidden></div>
  <div id="touch"><div id="stick"><i></i></div><section id="actions"></section><aside><button data-key="Escape">Ⅱ</button><button data-key="Tab" data-icon="phone"></button><button data-key="KeyC" data-icon="camera"></button></aside></div>
  <button id="destination" hidden></button>
+ <div id="street-tools" hidden><button id="hud-map" data-icon="pin" aria-label="Street map"></button><button id="hud-phone" data-icon="phone" aria-label="Phone"></button><button id="hud-camera" data-icon="camera" aria-label="Camera"></button></div>
+ <div id="next-stop" hidden><button id="next-pin"></button><button id="next-change" aria-label="Change suggestion">↻</button><button id="next-hide" aria-label="Hide suggestions">×</button></div>
+ <div id="stick-guide" hidden></div>
  <button id="chapter" hidden aria-label="Open Anna’s story"></button>
 </div>
 <div id="blackout" hidden aria-live="polite"><i></i><p><b id="koTitle"></b><span id="koReason"></span></p></div>
