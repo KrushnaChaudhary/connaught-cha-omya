@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#18161a"><title>Connaught Cha Omya • कॅनॉटचा ओम्या</title>
+<link rel="manifest" href="./game.webmanifest"><link rel="apple-touch-icon" href="./csn-192.png"><link rel="icon" href="./logo.svg">
+  <script type="module" crossorigin src="./assets/index-DL2ZUta-.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shop-names-Cm4hUaDk.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-_c0kz6N0.css">
+</head><body>
+<canvas id="scene" aria-label="Connaught Place 3D street"></canvas>
+<img id="arrival" alt="" fetchpriority="high" src="./omya-dusk.webp?v=chai">
+<div id="grade"></div>
+<main id="splash">
+<header><div class="brand"><img src="./logo.svg" alt=""> N–5 <b>/</b> <span>CHHATRAPATI SAMBHAJINAGAR</span></div>
+<div class="toptools"><button class="icon" id="audio" title="Toggle audio" data-icon="sound"></button><button class="icon" id="full" title="Fullscreen" data-icon="full"></button></div></header>
+<section class="cover">
+<div class="location"><span data-icon="pin"></span> CIDCO <i></i> N–5</div>
+<h1><span>CONNAUGHT CHA</span>OMYA</h1>
+<h2 lang="mr">कॅनॉटचा ओम्या</h2>
+<div class="ctas"><button class="play" id="start" disabled><span id="startlabel" role="status" aria-live="polite">Loading street</span><span data-icon="arrow"></span></button><button id="prefs" class="settings"><span data-icon="gear"></span> Settings</button></div>
+</section>
+<footer><span id="save-note">Autosave on</span></footer>
+</main>
+<button id="restore-audio" hidden>Enable sound</button>
+<div id="hud" hidden>
+ <div class="status"><div id="cash"></div><div id="heat"></div><div id="location"></div></div>
+ <div class="radar"><canvas id="radar" width="348" height="348"></canvas><div><span id="hp"><i id="ghost"></i><i id="health"></i></span><i id="stamina"></i></div></div><div id="hurt" aria-hidden="true"></div>
+ <section id="dispatch" hidden>
+  <header><b id="policeTitle"></b><span id="policeTime"></span></header>
+  <div id="policeDetail"></div>
+  <div id="policeMeter"><i></i></div>
+ </section>
+ <div id="edge" hidden></div><div id="drive"></div><div id="hints"></div><div id="tip" hidden></div><div id="subtitle" hidden></div>
+ <button id="neighbour" hidden></button>
+ <div id="orbit" hidden aria-hidden="true"><i></i></div>
+ <div id="beat" role="status" hidden></div>
+ <div id="touch"><div id="stick"><i></i></div><section id="actions"></section><aside><button data-key="Escape">Ⅱ</button><button data-key="Tab" data-icon="phone"></button><button data-key="KeyC" data-icon="camera"></button></aside></div>
+ <button id="destination" hidden></button>
+ <button id="chapter" hidden aria-label="Open Anna’s story"></button>
+</div>
+<div id="blackout" hidden aria-live="polite"><i></i><p><b id="koTitle"></b><span id="koReason"></span></p></div>
+<section id="receipt" role="dialog" aria-modal="true" aria-labelledby="outcome" hidden>
+ <article>
+  <header><h3 id="outcome"></h3><p id="incident"></p></header>
+  <dl id="costs"></dl>
+  <p id="release"></p>
+  <button id="continue" class="play">Continue <kbd>Enter</kbd></button>
+ </article>
+</section>
+<div id="dialogue" hidden></div>
+<div id="phone" hidden></div>
+<div id="pause" role="dialog" aria-labelledby="pauseTitle" hidden>
+ <section class="pause-shell">
+  <div class="eyebrow">CONNAUGHT &nbsp; / &nbsp; N–5</div>
+  <h3 id="pauseTitle">Paused</h3>
+  <button class="play" id="resume">Resume</button>
+  <nav id="pauseMenu">
+   <button data-panel="settings"><span data-icon="gear"></span>Settings</button>
+   <button data-panel="controls"><span data-icon="grid"></span>Controls</button>
+   <button id="rescue"><span data-icon="pin"></span>Return to Anna’s</button>
+   <button id="park"><span data-icon="left"></span>Recall bike</button>
+  </nav>
+  <div id="setup" hidden><div id="options"></div><div class="fine-links"><a href="./assets.html">Asset library ↗</a><a href="./credits.html" target="_blank" rel="noopener">Licences ↗</a></div></div>
+  <div id="guide" hidden><dl></dl></div>
+  <button id="pauseBack" hidden>← Back</button>
+ </section>
+</div>
+<div id="lost" role="alert" hidden><div><h3>Graphics paused</h3><p>Reload to continue from your latest save.</p><button class="play" id="retry">Reload game</button></div></div>
+</body></html>

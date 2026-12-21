@@ -1,0 +1,538 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112551,
+        "changed": "2014-01-24T14:31:08Z",
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3643895,
+            19.8781613
+          ],
+          [
+            75.3639295,
+            19.8781213
+          ],
+          [
+            75.3634414,
+            19.8780788
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112553,
+        "changed": "2014-01-24T14:31:08Z",
+        "tags": {
+          "highway": "footway"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3639948,
+            19.8774919
+          ],
+          [
+            75.3639295,
+            19.8781213
+          ],
+          [
+            75.3638673,
+            19.8787203
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112554,
+        "changed": "2014-01-24T14:31:08Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3634456,
+            19.8775019
+          ],
+          [
+            75.3639948,
+            19.8774919
+          ],
+          [
+            75.3645528,
+            19.8774887
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112555,
+        "changed": "2026-08-13T16:32:58Z",
+        "tags": {
+          "highway": "residential",
+          "surface": "paved"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.363401,
+            19.8798022
+          ],
+          [
+            75.363403,
+            19.8797334
+          ],
+          [
+            75.3634218,
+            19.8791768
+          ],
+          [
+            75.3634368,
+            19.8787308
+          ],
+          [
+            75.3634335,
+            19.8786911
+          ],
+          [
+            75.3634414,
+            19.8780788
+          ],
+          [
+            75.3634427,
+            19.8779029
+          ],
+          [
+            75.3634456,
+            19.8775019
+          ],
+          [
+            75.3634491,
+            19.8770038
+          ],
+          [
+            75.3634518,
+            19.8765768
+          ],
+          [
+            75.3634521,
+            19.8765058
+          ],
+          [
+            75.363438,
+            19.8756695
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112556,
+        "changed": "2018-05-17T12:44:04Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3634491,
+            19.8770038
+          ],
+          [
+            75.3629211,
+            19.8770137
+          ],
+          [
+            75.3629193,
+            19.8778907
+          ],
+          [
+            75.3629176,
+            19.8787011
+          ],
+          [
+            75.3634335,
+            19.8786911
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112557,
+        "changed": "2014-01-24T14:31:08Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3634218,
+            19.8791768
+          ],
+          [
+            75.3639909,
+            19.8791596
+          ],
+          [
+            75.3640701,
+            19.8791006
+          ],
+          [
+            75.3640716,
+            19.8787153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112558,
+        "changed": "2026-05-11T13:05:25Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.364561,
+            19.8764563
+          ],
+          [
+            75.3645594,
+            19.8764863
+          ],
+          [
+            75.3645592,
+            19.8765229
+          ],
+          [
+            75.3645578,
+            19.8767393
+          ],
+          [
+            75.3645563,
+            19.8769675
+          ],
+          [
+            75.3645528,
+            19.8774887
+          ],
+          [
+            75.3643895,
+            19.8781613
+          ],
+          [
+            75.364376,
+            19.8782287
+          ],
+          [
+            75.3642641,
+            19.8787866
+          ],
+          [
+            75.3640716,
+            19.8787153
+          ],
+          [
+            75.3638673,
+            19.8787203
+          ],
+          [
+            75.3634368,
+            19.8787308
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 258112561,
+        "changed": "2014-01-24T14:31:09Z",
+        "tags": {
+          "leisure": "park"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.3635569,
+              19.8775739
+            ],
+            [
+              75.3635781,
+              19.87865
+            ],
+            [
+              75.3641573,
+              19.8786367
+            ],
+            [
+              75.3644539,
+              19.8775606
+            ],
+            [
+              75.3635569,
+              19.8775739
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 588982230,
+        "changed": "2018-05-17T12:44:04Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3634427,
+            19.8779029
+          ],
+          [
+            75.3629193,
+            19.8778907
+          ],
+          [
+            75.3621034,
+            19.8779073
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 588982233,
+        "changed": "2018-05-17T12:44:04Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3639948,
+            19.8774919
+          ],
+          [
+            75.3640059,
+            19.8769855
+          ],
+          [
+            75.3639933,
+            19.8765462
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 588982234,
+        "changed": "2018-05-17T12:44:04Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3642641,
+            19.8787866
+          ],
+          [
+            75.3644934,
+            19.8788902
+          ],
+          [
+            75.3643903,
+            19.87946
+          ],
+          [
+            75.3652294,
+            19.8796699
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 588982235,
+        "changed": "2026-05-11T13:05:25Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3644934,
+            19.8788902
+          ],
+          [
+            75.3647321,
+            19.8789001
+          ],
+          [
+            75.3648615,
+            19.8783203
+          ],
+          [
+            75.3648782,
+            19.8782454
+          ],
+          [
+            75.3654082,
+            19.8783595
+          ],
+          [
+            75.3655287,
+            19.8783854
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 1253583287,
+        "changed": "2024-02-22T11:54:35Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.3648782,
+            19.8782454
+          ],
+          [
+            75.3648438,
+            19.878191
+          ],
+          [
+            75.3648639,
+            19.8780434
+          ],
+          [
+            75.364927,
+            19.8777206
+          ],
+          [
+            75.3649511,
+            19.8776134
+          ],
+          [
+            75.3646641,
+            19.8775667
+          ],
+          [
+            75.3646011,
+            19.8775478
+          ],
+          [
+            75.3645528,
+            19.8774887
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "way": 1512082877,
+        "changed": "2026-05-11T13:05:25Z",
+        "tags": {
+          "highway": "residential"
+        },
+        "source": "OpenStreetMap",
+        "confidence": "verified"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            75.364376,
+            19.8782287
+          ],
+          [
+            75.3648615,
+            19.8783203
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141210">
+<title>Bill kon denar? · Connaught Cha Omya</title>
+<meta property="og:image" content="https://csn-katta-mobile.afootslug128.chatgpt.site/listening/chotu-cover.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141210;color:#fffbf1;font:16px/1.25 system-ui,sans-serif}
+main{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;gap:18px;flex-direction:column;padding: max(12px,env(safe-area-inset-top)) 14px max(14px,env(safe-area-inset-bottom))}
+figure{position:relative;flex:none;margin:0;width:min(100%,440px,calc((100svh - 176px)*.5625));aspect-ratio:9/16;overflow:hidden;border-radius:16px;background:#211c16}
+video{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+button,a{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
+button{border:none}
+#start{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(transparent 62%,#08070780);color:white}
+#start svg{padding:21px;border-radius:50%;width:74px;height:74px;background:#ffcd56;fill:#21190f;box-shadow:0 2px 22px #12050052}
+#status{font-size:14px;font-weight:650;background:#16120ee5;padding:7px 14px;border-radius:24px}
+progress{width:115px;height:6px;accent-color:#ffcd56}
+section{width:min(100%,380px);text-align:center}
+h1{font-size:clamp(23px,5vw,30px);letter-spacing:-.04em;line-height:1.1;margin:0 0 6px}
+p{margin:0;color:#cec5b6;font-size:14px}
+nav{display:flex;gap:9px;margin:16px auto 0;justify-content:center;flex-wrap:wrap}
+nav>*{min-height:46px;display:flex;align-items:center;justify-content:center;gap:7px;background:#332e28;border-radius:12px;text-decoration:none;padding:0 15px;font-size:14px;font-weight:700}
+#save{background:#ffcd56;color:#21190f}
+[hidden]{display:none!important}
+@media(min-aspect-ratio:5/4) and (max-height:650px){
+main{flex-direction:row}figure{width:calc((100svh - 38px)*.5625)}section{width:min(52vw,380px)}
+}
+</style>
+</head>
+<body>
+<main>
+<figure>
+<video playsinline webkit-playsinline preload="auto" controls poster="/listening/chotu-cover.jpg?v=grip2" aria-label="Omya and Sonya at Chotu Vada Pav"></video>
+<button id="start" type="button" aria-label="Play reel" hidden>
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 4Q7 1 10 3L29 15Q31 16 29 18L10 30Q7 31 7 28Z"/></svg>
+<span role="status" id="status">Loading video…</span><progress max="100"></progress>
+</button>
+</figure>
+<section>
+<h1>Bill kon denar?</h1>
+<p>Connaught Cha Omya &nbsp;·&nbsp; Marathi &nbsp;·&nbsp; 0:30</p>
+<nav>
+<a id="save" download="Omya-Chotu-1080p.mp4" href="/listening/10-chotu-bill-kon-denar.mp4?v=grip2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Download 1080p</a>
+<a id="small" download="Omya-Chotu.mp4" href="/listening/chotu-mobile.mp4?v=grip2">Save 720p</a>
+</nav>
+<noscript><a href="/listening/chotu-mobile.mp4">Open mobile video</a></noscript>
+</section>
+</main>
+<script>
+const video=document.querySelector('video'),start=document.querySelector('#start'),label=document.querySelector('#status'),bar=document.querySelector('progress'),small=document.querySelector('#small')
+const path=small.href
+let ready=false,requested=false,file,loading=false
+video.controls=false
+start.hidden=false
+function promptPlay(msg){
+ start.hidden=false
+ video.controls=false
+ label.textContent=msg
+}
+function play(){
+ video.controls=true
+ start.hidden=true
+ video.play().catch(()=>promptPlay('Tap to play'))
+}
+async function load(){
+ loading=true
+ bar.hidden=false
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),60000)
+ try{
+  const response=await fetch(path,{signal:controller.signal})
+  if(!response.ok)throw Error('Download unavailable')
+  const total=Number(response.headers.get('content-length'))
+  const parts=[]
+  if(response.body&&response.body.getReader){
+   const reader=response.body.getReader()
+   let bytes=0
+   while(true){
+    const {value,done}=await reader.read()
+    if(done)break
+    parts.push(value);bytes+=value.byteLength
+    if(total){bar.value=100*bytes/total;label.textContent='Loading '+Math.round(bar.value)+'%'}
+   }
+  }else parts.push(await response.arrayBuffer())
+  const blob=new Blob(parts,{type:'video/mp4'})
+  if(!blob.size)throw Error('Empty file')
+  video.src=URL.createObjectURL(blob)
+  small.href=video.src
+  file=new File([blob],'Omya-Chotu.mp4',{type:'video/mp4'})
+  if(navigator.canShare?.({files:[file]})){
+   small.textContent='Save or share'
+   small.addEventListener('click',async event=>{
+    event.preventDefault()
+    try{await navigator.share({files:[file]})}catch(e){
+     if(e.name!=='AbortError')location.href=video.src
+    }
+   })
+  }
+  ready=true
+  label.textContent='Play reel'
+  if(requested)play()
+ }catch(e){promptPlay('Tap to retry')}
+ finally{clearTimeout(timer);loading=false;bar.hidden=true}
+}
+start.onclick=()=>{
+ if(ready)play()
+ else{requested=true;if(!loading)load()}
+}
+video.onended=()=>promptPlay('Watch again')
+video.onerror=()=>{
+ if(video.src.startsWith('blob:')){video.src=path;promptPlay('Tap to play')}
+ else{ready=false;promptPlay('Try again or download below')}
+}
+load()
+</script>
+</body>
+</html>
